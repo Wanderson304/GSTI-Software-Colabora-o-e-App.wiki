@@ -5,3 +5,9 @@
 1 - [CURSO OFICIAL: Exchange Server 2010 - Visão Geral do Exchange Server 2010](https://www.youtube.com/watch?v=-HzKPyiCBtI&list=PLHKwyVmqbSygoEmacBNWXSZDt_Be37oQ9) <br>
 2 - [Curso de microsoft exchange server](https://www.youtube.com/watch?v=PDaJsx9cJBo&list=PLyasZ9VOnqAJVAgCZWQ3f4EOrmy9F7nRm&index=1) <br>
 3 - [Administrando o Microsoft Exchange Server](https://uniacademy.com.br/cursos/administrando-o-microsoft-exchange-server/) <br>
+
+**Solução de problemas**
+
+[Problemas atuais com o Microsoft Exchange ActiveSync e dispositivos de terceiros](https://support.microsoft.com/pt-br/help/2563324/current-issues-with-exchange-activesync-and-third-party-device) <br>
+[Solucionar problemas do ActiveSync com o Exchange Server](https://support.microsoft.com/pt-br/help/10047/troubleshoot-activesync-with-exchange-server) <br>
+[Correções ou soluções para problemas recentes no Outlook para PC](https://support.office.com/pt-pt/article/corre%C3%A7%C3%B5es-ou-solu%C3%A7%C3%B5es-para-problemas-recentes-no-outlook-para-pc-ecf61305-f84f-4e13-bb73-95a214ac1230) <br>
