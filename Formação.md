@@ -1,3 +1,4 @@
 **Formação**
 
-[Instalando Microsoft Exchange Server 2013 passo a passo](https://www.youtube.com/watch?v=wJeS2rrqz78) <br>
+1 - [CURSO OFICIAL: Exchange Server 2010 - Visão Geral do Exchange Server 2010](https://www.youtube.com/watch?v=-HzKPyiCBtI&list=PLHKwyVmqbSygoEmacBNWXSZDt_Be37oQ9) <br>
+2 - [Curso de microsoft exchange server](https://www.youtube.com/watch?v=PDaJsx9cJBo&list=PLyasZ9VOnqAJVAgCZWQ3f4EOrmy9F7nRm&index=1) <br>
