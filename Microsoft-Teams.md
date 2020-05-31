@@ -2,6 +2,7 @@
 
 **Formação**
 
+[Microsoft Teams Básico](https://www.youtube.com/watch?v=-3DqkL_2RKY&list=PL50rZONmv8ZSN1_9BIpCe7m_mNOtyqDCz) <br>
 [Microsoft Teams](https://www.udemy.com/course/microsoft-teams-br/) <br>
 [Teams para Professores](https://www.udemy.com/course/teamsparaprofessores/) <br> 
 [Curso completo de Microsoft Teams](https://www.udemy.com/course/curso-completo-de-microsoft-teams/) <br>
