@@ -5,6 +5,7 @@
 1 - [CURSO OFICIAL: Exchange Server 2010 - Visão Geral do Exchange Server 2010](https://www.youtube.com/watch?v=-HzKPyiCBtI&list=PLHKwyVmqbSygoEmacBNWXSZDt_Be37oQ9) <br>
 2 - [Curso de microsoft exchange server](https://www.youtube.com/watch?v=PDaJsx9cJBo&list=PLyasZ9VOnqAJVAgCZWQ3f4EOrmy9F7nRm&index=1) <br>
 3 - [Administrando o Microsoft Exchange Server](https://uniacademy.com.br/cursos/administrando-o-microsoft-exchange-server/) <br>
+4 - [Build a Mail Server on Windows - Unlimited Business Emails!](https://www.udemy.com/course/build-windows-mail-server-unlimited-business-emails/) <br>
 
 **Solução de problemas**
 
