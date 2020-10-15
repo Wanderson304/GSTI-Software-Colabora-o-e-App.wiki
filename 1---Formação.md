@@ -13,6 +13,9 @@
 7 - [Complete Exchange 2013 and 2016 Practical Guide](https://www.udemy.com/course/complete-exchange-2013-practical-guide/) <br>
 8 - [Exchange Server 2016 Administration with Real life scenarios](https://www.udemy.com/course/exchange-server-2016-learn-to-become-expert/) <br>
 
+09 - [Office 365 - Exchange Online - Beginner to Professional 2019](https://www.udemy.com/course/o365exchangeonline/) <br>
+10 - [IT Support training | Exchange Online 2016 | Office 365](https://www.udemy.com/course/it-support-training-exchange-online-2016-office-365/) <br>
+
 **Solução de problemas**
 
 [Problemas atuais com o Microsoft Exchange ActiveSync e dispositivos de terceiros](https://support.microsoft.com/pt-br/help/2563324/current-issues-with-exchange-activesync-and-third-party-device) <br>
