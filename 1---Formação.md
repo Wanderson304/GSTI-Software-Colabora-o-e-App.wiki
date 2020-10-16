@@ -30,4 +30,5 @@
 
 **Sites e Blogs**
 
-[office365brasil](https://www.office365brasil.com.br/) <br>
+[Office365brasil](https://www.office365brasil.com.br/) <br>
+[Blogdolopez](https://blogdolopez.com/) <br>
