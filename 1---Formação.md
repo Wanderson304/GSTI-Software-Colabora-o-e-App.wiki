@@ -26,3 +26,7 @@
 **Outros**
 
 [13 Comandos obrigatórios do Microsoft 365 Powershell](https://dicasdeinfra.com.br/13-comandos-obrigatorios-do-microsoft-365-powershell/) <br>
+
+**Sites e Blogs**
+
+[office365brasil](https://www.office365brasil.com.br/) <br>
