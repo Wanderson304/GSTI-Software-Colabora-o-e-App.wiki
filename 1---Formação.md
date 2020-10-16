@@ -26,6 +26,7 @@
 **Outros**
 
 [13 Comandos obrigatórios do Microsoft 365 Powershell](https://dicasdeinfra.com.br/13-comandos-obrigatorios-do-microsoft-365-powershell/) <br>
+[Exchange Server – Scripts e ferramentas para monitoração e administração do ambiente](https://blogdolopez.com/2015/09/03/exchange-server-scripts-e-ferramentas-para-monitoracao-e-administracao-do-ambiente%E2%80%8F/) <br>
 
 **Sites e Blogs**
 
