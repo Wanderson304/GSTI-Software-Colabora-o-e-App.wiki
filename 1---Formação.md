@@ -4,17 +4,16 @@
 
 1 - [CURSO OFICIAL: Exchange Server 2010 - Visão Geral do Exchange Server 2010](https://www.youtube.com/watch?v=-HzKPyiCBtI&list=PLHKwyVmqbSygoEmacBNWXSZDt_Be37oQ9) <br>
 2 - [Curso de microsoft exchange server](https://www.youtube.com/watch?v=PDaJsx9cJBo&list=PLyasZ9VOnqAJVAgCZWQ3f4EOrmy9F7nRm&index=1) <br>
-3 - [Administrando o Microsoft Exchange Server](https://uniacademy.com.br/cursos/administrando-o-microsoft-exchange-server/) <br>
-4 - [Build a Mail Server on Windows - Unlimited Business Emails!](https://www.udemy.com/course/build-windows-mail-server-unlimited-business-emails/) <br>
+3.1 - [Administrando o Microsoft Exchange Server](https://uniacademy.com.br/cursos/administrando-o-microsoft-exchange-server/) <br>
+4.1 - [Exchange Online para Administradores](https://uniacademy.com.br/cursos/exchange-online-para-administradores/) <br>
 
+4.1 - [Office 365 - Exchange Online - Beginner to Professional 2019](https://www.udemy.com/course/o365exchangeonline/) <br>
+4.2 - [IT Support training | Exchange Online 2016 | Office 365](https://www.udemy.com/course/it-support-training-exchange-online-2016-office-365/) <br>
 
 5 - [70-662: Deploying Microsoft Exchange Server 2010](https://www.udemy.com/course/70-662-deploying-microsoft-exchange-server-2010/) <br>
 6 - [Microsoft 70-341: Core Solutions of Exchange Server 201](https://www.udemy.com/course/microsoft-70-341-core-solutions-of-exchange-server-2013/) <br>
 7 - [Complete Exchange 2013 and 2016 Practical Guide](https://www.udemy.com/course/complete-exchange-2013-practical-guide/) <br>
 8 - [Exchange Server 2016 Administration with Real life scenarios](https://www.udemy.com/course/exchange-server-2016-learn-to-become-expert/) <br>
-
-09 - [Office 365 - Exchange Online - Beginner to Professional 2019](https://www.udemy.com/course/o365exchangeonline/) <br>
-10 - [IT Support training | Exchange Online 2016 | Office 365](https://www.udemy.com/course/it-support-training-exchange-online-2016-office-365/) <br>
 
 **Solução de problemas**
 
