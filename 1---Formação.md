@@ -22,3 +22,7 @@
 [Correções ou soluções para problemas recentes no Outlook para PC](https://support.office.com/pt-pt/article/corre%C3%A7%C3%B5es-ou-solu%C3%A7%C3%B5es-para-problemas-recentes-no-outlook-para-pc-ecf61305-f84f-4e13-bb73-95a214ac1230) <br>
 
 [Associado a Office 365](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/1.-0-Forma%C3%A7%C3%A3o) <br>
+
+**Outros**
+
+[13 Comandos obrigatórios do Microsoft 365 Powershell](https://dicasdeinfra.com.br/13-comandos-obrigatorios-do-microsoft-365-powershell/) <br>
