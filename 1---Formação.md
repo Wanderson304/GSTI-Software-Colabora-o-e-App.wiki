@@ -43,3 +43,7 @@
 
 - Exibir em qual data base o usuario está associado <br>
   get-mailbox [Nome usuário] | findstr | "Database" <br>
+
+- Desabilitar mailbox de um usuário <br>
+  Disable-Mailbox "[Nome do usuario]" <br>
+
