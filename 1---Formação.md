@@ -32,3 +32,11 @@
 
 [Office365brasil](https://www.office365brasil.com.br/) <br>
 [Blogdolopez](https://blogdolopez.com/) <br>
+
+**Comandos do dia a dia - Exchange Shell** 
+
+- Exibir mailbox de um usuário <br>
+  get-mailbox [Nome uduário]
+
+- Exibir mailbox de um usuário em modo Lit <br>
+  get-mailbox [Nome do usuário] : format-list <br>
