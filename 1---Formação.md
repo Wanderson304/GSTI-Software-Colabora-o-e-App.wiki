@@ -50,3 +50,6 @@
 - Desabilitar mailbox de um usuário <br>
   Disable-Mailbox "[Nome do usuario]" <br>
 
+[Erros cronológicos](Error Code 8224
+https://www.petenetlive.com/KB/Article/0001451) <br>
+
