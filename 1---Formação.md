@@ -1,6 +1,7 @@
 **Formação**´
 
 [Documentação](https://docs.microsoft.com/pt-br/exchange/exchange-server-2013-exchange-2013-help) <br>
+[Instalando Exchange Server 2013](https://jeffersoncastilho.com.br/2014/05/06/instalando-o-exchange-2013/) <br>
 
 **Treinamentos**
 
