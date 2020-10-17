@@ -39,4 +39,7 @@
   get-mailbox [Nome uduário]
 
 - Exibir mailbox de um usuário em modo Lit <br>
-  get-mailbox [Nome do usuário] : format-list <br>
+  get-mailbox [Nome do usuário] | format-list <br>
+
+- Exibir em qual data base o usuario está associado <br>
+  get-mailbox [Nome usuário] | findstr | "Database" <br>
