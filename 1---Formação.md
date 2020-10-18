@@ -38,8 +38,8 @@
 
 **Comandos do dia a dia - Exchange Shell** 
 
-- Exibir log completo de toda a instalação do Exchabge <br>
-  ExchangeSetupLog\ExchangeSetup.log <br> 
+- Exibir log completo de toda a instalação do Exchabge (Use o Executar) <br>
+  c:\ExchangeSetupLog\ExchangeSetup.log <br> 
 
 - Exibir status do Exchange - Detalhes de instalação e licença<br>
   Get-ExchengeServer -Identity exchange [Nome do Servidor] <br> 
