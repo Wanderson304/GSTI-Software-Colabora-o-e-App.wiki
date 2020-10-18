@@ -41,8 +41,11 @@
 - Exibir status do Exchange <br>
   Get-ExchengeServer -Identity exchange [Nome do Servidor] <br> 
 
+- Exibir status do Exchange em modo lista (Retorna mais detalhes)<br>
+  Get-ExchengeServer -Identity exchange [Nome do Servidor] | list <br> 
+
 - Exibir mailbox de um usuário <br>
-  get-mailbox [Nome uduário]
+  get-mailbox [Nome uduário] <br>
 
 - Exibir mailbox de um usuário em modo Lit <br>
   get-mailbox [Nome do usuário] | format-list <br>
