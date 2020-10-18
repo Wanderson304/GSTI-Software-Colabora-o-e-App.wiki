@@ -11,7 +11,6 @@
 4.1 - [Exchange Online para Administradores](https://uniacademy.com.br/cursos/exchange-online-para-administradores/) <br>
 
 4.1 - [Office 365 - Exchange Online - Beginner to Professional 2019](https://www.udemy.com/course/o365exchangeonline/) <br>
-4.2 - [IT Support training | Exchange Online 2016 | Office 365](https://www.udemy.com/course/it-support-training-exchange-online-2016-office-365/) <br>
 
 5 - [70-662: Deploying Microsoft Exchange Server 2010](https://www.udemy.com/course/70-662-deploying-microsoft-exchange-server-2010/) <br>
 6 - [Microsoft 70-341: Core Solutions of Exchange Server 201](https://www.udemy.com/course/microsoft-70-341-core-solutions-of-exchange-server-2013/) <br>
