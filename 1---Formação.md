@@ -47,8 +47,11 @@
 - Exibir status do Exchange em modo lista (Retorna mais detalhes)<br>
   Get-ExchengeServer -Identity exchange [Nome do Servidor] | list <br> 
 
-- Exibir o tamanho total de caixa de e-mail <br>
+- Exibir dados básicos da Maialbox database <br>
   Get-MailboxDatabase <br>  
+
+- Exibir dados detalhados da Maialbox database <br>
+  Get-MailboxDatabase | format-list <br>
 
 - Exibir mailbox de um usuário <br>
   get-mailbox [Nome uduário] <br>
