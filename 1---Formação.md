@@ -38,6 +38,9 @@
 
 **Comandos do dia a dia - Exchange Shell** 
 
+- Exibir status do Exchange <br>
+  Get-ExchengeServer -Identity exchange [Nome do Servidor] <br> 
+
 - Exibir mailbox de um usuário <br>
   get-mailbox [Nome uduário]
 
