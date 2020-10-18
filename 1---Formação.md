@@ -76,3 +76,4 @@
 [Caixas de correio compartilhadas](https://docs.microsoft.com/pt-br/exchange/collaboration/shared-mailboxes/shared-mailboxes?view=exchserver-2019) <br>
 [Criando caixas de correio em massa via PowerShell no Exchange Server](https://uniacademy.com.br/criando-caixas-de-correio-em-massa/) <br>
 [Exportar .PST usuario](https://docs.microsoft.com/pt-br/exchange/recipients/mailbox-import-and-export/export-procedures?view=exchserver-2019) <br>
+[Como contar a quantidade de Mailbox ( Caixas de correio ) em uma Database no Exchange Server 2013 / 2010](https://uniacademy.com.br/como-contar-a-quantidade-de-mailbox-caixas-de-correio-em-uma-database-no-exchange-server-2013-2010/) <br>
