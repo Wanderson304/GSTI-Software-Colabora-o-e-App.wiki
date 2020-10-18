@@ -63,4 +63,5 @@
 
 [Error Code 8224](https://www.petenetlive.com/KB/Article/0001451) <br>
 [HTTP 500 Error in Exchange Server 2016](https://www.youtube.com/watch?v=WrsAYr-_J4Q) <br>
+[HTTP 500 Error Microsoft](https://support.microsoft.com/pt-br/help/3176540/owa-error-reporting-responds-with-a-http-error-500-in-owaserialization) <br>
 
