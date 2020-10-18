@@ -38,7 +38,7 @@
 
 **Comandos do dia a dia - Exchange Shell** 
 
-- Exibir status do Exchange <br>
+- Exibir status do Exchange - Detalhes de instalação e licença<br>
   Get-ExchengeServer -Identity exchange [Nome do Servidor] <br> 
 
 - Exibir status do Exchange em modo lista (Retorna mais detalhes)<br>
