@@ -77,3 +77,4 @@
 [Exportar .PST usuario](https://docs.microsoft.com/pt-br/exchange/recipients/mailbox-import-and-export/export-procedures?view=exchserver-2019) <br>
 [Como contar a quantidade de Mailbox ( Caixas de correio ) em uma Database no Exchange Server 2013 / 2010](https://uniacademy.com.br/como-contar-a-quantidade-de-mailbox-caixas-de-correio-em-uma-database-no-exchange-server-2013-2010/) <br>
 [Mover usuário para outra base de mailbox](https://blogs.itpro.es/jairgomez/2015/06/12/exchange-server-2013-mover-buzon-de-usuario-a-otra-base-de-datos-de-buzones/) <br>
+[Usar o Backup do Windows Server para fazer backup e restaurar dados do Exchange](https://docs.microsoft.com/pt-br/exchange/using-windows-server-backup-to-back-up-and-restore-exchange-data-exchange-2013-help) <br>
