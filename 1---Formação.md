@@ -87,7 +87,3 @@
 [Mxtoolbox](https://mxtoolbox.com/EmailHeaders.aspx) - Lista de Blacklist  <br>
 [Lista de Blacklist](https://i7host.com.br/seu-email-esta-em-blacklist/) <br>
 
-**Portal / Intranet / Extranet**
-
-[Criando uma extranet para cliente e parceiros através do Sharepoint online](https://www.youtube.com/watch?v=PLN9vNqAFik) <br>
-[SharePoint Online - Criando uma Intranet com o SharePoint Online](https://www.youtube.com/watch?v=kjk6Pm278M4&list=PLikWLq1X-P1nYpf_BUF40X1cc2D4_OcvA) <br>
