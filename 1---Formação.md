@@ -82,4 +82,5 @@
 
 **Ferramentas e Recursos de ADM** <br>
 
-[Testconnectivity](https://testconnectivity.microsoft.com/tests/o365) <br>
+[Testconnectivity](https://testconnectivity.microsoft.com/tests/o365) - Analises de cabeçalho de mensagem<br>
+[Mxtoolbox](https://mxtoolbox.com/EmailHeaders.aspx) - Analises de cabeçalho de mensagem <br>
