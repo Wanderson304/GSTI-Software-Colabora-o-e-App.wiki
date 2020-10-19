@@ -79,3 +79,7 @@
 [Mover usuário para outra base de mailbox](https://blogs.itpro.es/jairgomez/2015/06/12/exchange-server-2013-mover-buzon-de-usuario-a-otra-base-de-datos-de-buzones/) <br>
 [Usar o Backup do Windows Server para fazer backup e restaurar dados do Exchange](https://docs.microsoft.com/pt-br/exchange/using-windows-server-backup-to-back-up-and-restore-exchange-data-exchange-2013-help) <br>
 [Backup e Restore em um Microsoft Exchange Server 2013 com o Microsoft Windows Backup](https://www.youtube.com/watch?v=aK5LashwLm0) <br>
+
+**Ferramentas e Recursos de ADM** <br>
+
+[Testconnectivity](https://testconnectivity.microsoft.com/tests/o365) <br>
