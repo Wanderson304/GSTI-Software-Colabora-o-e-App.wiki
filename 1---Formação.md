@@ -2,6 +2,7 @@
 
 [Documentação](https://docs.microsoft.com/pt-br/exchange/exchange-server-2013-exchange-2013-help) <br>
 [Instalando Exchange Server 2013](https://jeffersoncastilho.com.br/2014/05/06/instalando-o-exchange-2013/) <br>
+[Gerenciar Office 365 com PowerShell](https://docs.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide) <br>
 
 **Treinamentos**
 
@@ -29,6 +30,9 @@
 
 [13 Comandos obrigatórios do Microsoft 365 Powershell](https://dicasdeinfra.com.br/13-comandos-obrigatorios-do-microsoft-365-powershell/) <br>
 [Exchange Server – Scripts e ferramentas para monitoração e administração do ambiente](https://blogdolopez.com/2015/09/03/exchange-server-scripts-e-ferramentas-para-monitoracao-e-administracao-do-ambiente%E2%80%8F/) <br>
+[7 Scripts de PowerShell para Microsoft 365 que você precisa conhecer](https://uniacademy.com.br/7-scripts-de-powershell-para-microsoft-365-que-voce-precisa-conhecer-2/) <br>
+[Saiba como gerenciar usuários e grupos do SharePoint Online com o Office 365 PowerShell](https://www.combina.com/blog/office365/saiba-como-gerenciar-usuarios-e-grupos-do-sharepoint-online-com-o-office-365-powershell/) <br>
+[]() <br>
 
 **Sites e Blogs**
 
