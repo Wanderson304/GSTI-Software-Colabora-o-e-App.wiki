@@ -84,10 +84,16 @@
 [Usar o Backup do Windows Server para fazer backup e restaurar dados do Exchange](https://docs.microsoft.com/pt-br/exchange/using-windows-server-backup-to-back-up-and-restore-exchange-data-exchange-2013-help) <br>
 [Backup e Restore em um Microsoft Exchange Server 2013 com o Microsoft Windows Backup](https://www.youtube.com/watch?v=aK5LashwLm0) <br>
 
+**Desistação**
+
+[Desinstalação Exchange 2013](https://blog.thirdechelon.org/2014/05/how-to-uninstall-exchange-2013-on-server-2012/) <br>
+
 **Ferramentas e Recursos de ADM** <br>
 
 [Testconnectivity](https://testconnectivity.microsoft.com/tests/o365) - Analises de cabeçalho de mensagem<br>
 [Mxtoolbox](https://mxtoolbox.com/EmailHeaders.aspx) - Analises de cabeçalho de mensagem <br>
 [Mxtoolbox](https://mxtoolbox.com/EmailHeaders.aspx) - Lista de Blacklist  <br>
 [Lista de Blacklist](https://i7host.com.br/seu-email-esta-em-blacklist/) <br>
+
+
 
