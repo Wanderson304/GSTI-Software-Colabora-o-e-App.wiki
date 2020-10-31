@@ -4,6 +4,7 @@
 [Instalando Exchange Server 2013](https://jeffersoncastilho.com.br/2014/05/06/instalando-o-exchange-2013/) <br>
 [Gerenciar Office 365 com PowerShell](https://docs.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide) <br>
 
+[Home Office 365](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/1.0-Foma%C3%A7%C3%A3o-Exchange-Server) <br>
 **Treinamentos**
 
 1 - [CURSO OFICIAL: Exchange Server 2010 - Visão Geral do Exchange Server 2010](https://www.youtube.com/watch?v=-HzKPyiCBtI&list=PLHKwyVmqbSygoEmacBNWXSZDt_Be37oQ9) - **OK** <br>
