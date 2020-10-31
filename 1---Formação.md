@@ -14,11 +14,6 @@
 4.1 - [Office 365 - Exchange Online - Beginner to Professional 2019](https://www.udemy.com/course/o365exchangeonline/) <br>
 
 
-1 - [Doc PowerShell Exchange On-line](https://docs.microsoft.com/pt-br/powershell/exchange/index.md?view=exchange-ps) <br>
-2 - [Powershell – Habilitando conexão remota](https://www.joaoheytor.com/2016/07/08/powershell-habilitando-conexao-remota/) <br>
-3 - [Use o módulo Exchange Online PowerShell V2](https://uniacademy.com.br/use-o-modulo-exchange-online-powershell-v2/) <br>
-
-
 5 - [70-662: Deploying Microsoft Exchange Server 2010](https://www.udemy.com/course/70-662-deploying-microsoft-exchange-server-2010/) <br>
 6 - [Microsoft 70-341: Core Solutions of Exchange Server 201](https://www.udemy.com/course/microsoft-70-341-core-solutions-of-exchange-server-2013/) <br>
 7 - [Complete Exchange 2013 and 2016 Practical Guide](https://www.udemy.com/course/complete-exchange-2013-practical-guide/) <br>
@@ -101,5 +96,11 @@
 [Mxtoolbox](https://mxtoolbox.com/EmailHeaders.aspx) - Lista de Blacklist  <br>
 [Lista de Blacklist](https://i7host.com.br/seu-email-esta-em-blacklist/) <br>
 
-**Treinamentos**
+**Outros**
+
+1 - [Doc PowerShell Exchange On-line](https://docs.microsoft.com/pt-br/powershell/exchange/index.md?view=exchange-ps) <br>
+2 - [Powershell – Habilitando conexão remota](https://www.joaoheytor.com/2016/07/08/powershell-habilitando-conexao-remota/) <br>
+3 - [Use o módulo Exchange Online PowerShell V2](https://uniacademy.com.br/use-o-modulo-exchange-online-powershell-v2/) <br>
+
+
 
