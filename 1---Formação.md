@@ -88,6 +88,9 @@
 [Usar o Backup do Windows Server para fazer backup e restaurar dados do Exchange](https://docs.microsoft.com/pt-br/exchange/using-windows-server-backup-to-back-up-and-restore-exchange-data-exchange-2013-help) <br>
 [Backup e Restore em um Microsoft Exchange Server 2013 com o Microsoft Windows Backup](https://www.youtube.com/watch?v=aK5LashwLm0) <br>
 
+[Office 365 – Obtendo o tamanho das caixas de correio via PowerShell](https://paulosantanna.com/2019/05/31/office-365-obtendo-o-tamanho-das-caixas-de-correio-via-powershell/) <br>
+[Exchange Server – Listar / Exportar informações da Caixa de Correio do Servidor](https://andrelaudari.wordpress.com/2014/05/13/exchange-server-listar-exportar-informacoes-da-caixa-de-correio-do-servidor/) <br>
+
 **Desistação**
 
 [Desinstalação Exchange 2013](https://blog.thirdechelon.org/2014/05/how-to-uninstall-exchange-2013-on-server-2012/) <br>
