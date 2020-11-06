@@ -45,6 +45,9 @@
 
 **Comandos do dia a dia - Exchange Shell** 
 
+- Conectar-se ao Exchange Online. Obs: Depois de está tudo configurado <br>
+  Connect-ExchangeOnline <br>
+
 - Exibir log completo de toda a instalação do Exchabge (Use o Executar) <br>
   c:\ExchangeSetupLog\ExchangeSetup.log <br> 
 
