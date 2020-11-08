@@ -95,6 +95,11 @@
 [Exchange Server – Listar / Exportar informações da Caixa de Correio do Servidor](https://andrelaudari.wordpress.com/2014/05/13/exchange-server-listar-exportar-informacoes-da-caixa-de-correio-do-servidor/) <br>
 [Comando de gerenciamentos](https://sid-500.com/category/microsoft-365/) <br>
 
+**Gerenciamento database**
+
+[Gerenciando uma mailbox database no Exchange Server](https://uniacademy.com.br/gerenciando-databases-no-exchange-server/) <br>
+
+
 **Desistação**
 
 [Desinstalação Exchange 2013](https://blog.thirdechelon.org/2014/05/how-to-uninstall-exchange-2013-on-server-2012/) <br>
