@@ -36,6 +36,7 @@
 [Exchange Server – Scripts e ferramentas para monitoração e administração do ambiente](https://blogdolopez.com/2015/09/03/exchange-server-scripts-e-ferramentas-para-monitoracao-e-administracao-do-ambiente%E2%80%8F/) <br>
 [7 Scripts de PowerShell para Microsoft 365 que você precisa conhecer](https://uniacademy.com.br/7-scripts-de-powershell-para-microsoft-365-que-voce-precisa-conhecer-2/) <br>
 [Saiba como gerenciar usuários e grupos do SharePoint Online com o Office 365 PowerShell](https://www.combina.com/blog/office365/saiba-como-gerenciar-usuarios-e-grupos-do-sharepoint-online-com-o-office-365-powershell/) <br>
+[Recuperando itens deletados no novo Exchange Admin Center](https://dicasdeinfra.com.br/recuperando-itens-deletados-no-novo-exchange-admin-center/?fbclid=IwAR2RAnIWYldZweiPK7M69opriwS5sVbl0L0mFlFMBVOyAsuqkX2XTRjINX8) <br>
 
 [Criar e gerenciar grupos de distribuição no Exchange Online](https://docs.microsoft.com/pt-br/exchange/recipients-in-exchange-online/manage-distribution-groups/manage-distribution-groups) <br>
 [Gerenciar grupos de distribuição](https://docs.microsoft.com/pt-br/exchange/recipients/distribution-groups?view=exchserver-2019) <br>
