@@ -1,6 +1,6 @@
 **Formação**´
 
-[Documentação](https://docs.microsoft.com/pt-br/exchange/exchange-server-2013-exchange-2013-help) <br>
+[Documentação](https://docs.microsoft.com/pt-br/exchange/exchange-server-2013-exchange-2013-help) - [Parei aqui](https://docs.microsoft.com/pt-br/exchange/updates-for-exchange-2013-exchange-2013-help) <br>
 [Instalando Exchange Server 2013](https://jeffersoncastilho.com.br/2014/05/06/instalando-o-exchange-2013/) <br>
 [Gerenciar Office 365 com PowerShell](https://docs.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide) <br>
 [Centro de administração do Exchange no Exchange Online](https://docs.microsoft.com/pt-br/exchange/exchange-admin-center) <br>
