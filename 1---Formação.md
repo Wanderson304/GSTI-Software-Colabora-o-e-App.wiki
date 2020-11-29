@@ -8,6 +8,7 @@
 [Inplantação](https://docs.microsoft.com/pt-br/exchange/planning-and-deployment-for-exchange-2013-installation-instructions) <br>
 
 [Home Office 365](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/1.0-Foma%C3%A7%C3%A3o-Exchange-Server) <br>
+
 **Treinamentos**
 
 1 - [CURSO OFICIAL: Exchange Server 2010 - Visão Geral do Exchange Server 2010](https://www.youtube.com/watch?v=-HzKPyiCBtI&list=PLHKwyVmqbSygoEmacBNWXSZDt_Be37oQ9) - **OK** <br>
