@@ -29,8 +29,8 @@
 [Problemas atuais com o Microsoft Exchange ActiveSync e dispositivos de terceiros](https://support.microsoft.com/pt-br/help/2563324/current-issues-with-exchange-activesync-and-third-party-device) <br>
 [Solucionar problemas do ActiveSync com o Exchange Server](https://support.microsoft.com/pt-br/help/10047/troubleshoot-activesync-with-exchange-server) <br>
 [Correções ou soluções para problemas recentes no Outlook para PC](https://support.office.com/pt-pt/article/corre%C3%A7%C3%B5es-ou-solu%C3%A7%C3%B5es-para-problemas-recentes-no-outlook-para-pc-ecf61305-f84f-4e13-bb73-95a214ac1230) <br>
-
 [Associado a Office 365](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/1.-0-Forma%C3%A7%C3%A3o---Office-365) <br>
+[Varias soluções do dia a dia](https://solucoesms.com.br/tag/exchange/) <br>
 
 **Outros**
 
