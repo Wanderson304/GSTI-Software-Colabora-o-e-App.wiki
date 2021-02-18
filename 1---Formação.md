@@ -5,7 +5,12 @@
 [Gerenciar Office 365 com PowerShell](https://docs.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide) <br>
 [Centro de administração do Exchange no Exchange Online](https://docs.microsoft.com/pt-br/exchange/exchange-admin-center) <br>
 [Sobre a função de administrador do Exchange Online](https://docs.microsoft.com/pt-br/microsoft-365/admin/add-users/about-exchange-online-admin-role?view=o365-worldwide) <br>
+
 [Inplantação](https://docs.microsoft.com/pt-br/exchange/planning-and-deployment-for-exchange-2013-installation-instructions) <br>
+[Migrando correio corporativo da Kinghost para o Exchange Online via Quest OnDemand Migration](https://www.youtube.com/watch?v=l1vcihl7VVw&t=31s) <br>
+[Migrando e mails para o Exchange Online - Azure Week Ed. 2](https://www.youtube.com/watch?v=p-OU9Ho0_AA) <br>
+[]() <br>
+
 
 [Home Office 365](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/1.0-Foma%C3%A7%C3%A3o-Exchange-Server) <br>
 
