@@ -11,8 +11,7 @@
 
 **Treinamentos**
 
-1.1 - [[ACADEMIA 365] Administrando Exchange Online – parte 1](https://www.youtube.com/watch?v=hS1GphKRITM) - OK <br>
-1.1 - [[ACADEMIA 365] Administrando Exchange Online – parte 2](https://www.youtube.com/watch?v=1-wUy2ZTVkc) - OK <br>
+0 - [[ACADEMIA 365]](https://www.youtube.com/watch?v=3VuuiMTXKuA&list=PL-RFNleZtgSDLILPJGccVva3gbY3kE7Mp) <br>
 1 - [CURSO OFICIAL: Exchange Server 2010 - Visão Geral do Exchange Server 2010](https://www.youtube.com/watch?v=-HzKPyiCBtI&list=PLHKwyVmqbSygoEmacBNWXSZDt_Be37oQ9) - **OK** <br>
 2 - [Curso de microsoft exchange server](https://www.youtube.com/watch?v=PDaJsx9cJBo&list=PLyasZ9VOnqAJVAgCZWQ3f4EOrmy9F7nRm&index=1) - OK<br>
 3.1 - [Administrando o Microsoft Exchange Server](https://uniacademy.com.br/cursos/administrando-o-microsoft-exchange-server/) - OK <br>
