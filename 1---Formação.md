@@ -13,7 +13,7 @@
 []() <br>
 
 
-[Home Office 365](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/1.0-Foma%C3%A7%C3%A3o-Exchange-Server) <br>
+[SharePoint](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/2.0-Forma%C3%A7%C3%A3o-SharePoint) <br>
 
 **Treinamentos**
 
