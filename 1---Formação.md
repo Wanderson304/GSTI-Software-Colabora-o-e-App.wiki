@@ -20,6 +20,7 @@
 3.1 - [Administrando o Microsoft Exchange Server](https://uniacademy.com.br/cursos/administrando-o-microsoft-exchange-server/) - OK <br>
 4.1 - [Exchange Online para Administradores](https://uniacademy.com.br/cursos/exchange-online-para-administradores/) - OK <br>
 4.1 - [Office 365 - Exchange Online - Beginner to Professional 2019](https://www.udemy.com/course/o365exchangeonline/) <br>
+4.2 - [Microsoft Club - Modulo 3 - ...]() <br>
 
 
 5 - [70-662: Deploying Microsoft Exchange Server 2010](https://www.udemy.com/course/70-662-deploying-microsoft-exchange-server-2010/) <br>
