@@ -3,6 +3,8 @@
 [Documentação](https://docs.microsoft.com/pt-br/exchange/exchange-server-2013-exchange-2013-help) - [Parei aqui](https://docs.microsoft.com/pt-br/exchange/planning-and-deployment-for-exchange-2013-installation-instructions) <br>
 
 [Instalando Exchange Server 2013](https://jeffersoncastilho.com.br/2014/05/06/instalando-o-exchange-2013/) <br>
+[Instalando Microsoft Exchange Server 2013 passo a passo](https://www.youtube.com/watch?v=wJeS2rrqz78) <br>
+
 [Gerenciar Office 365 com PowerShell](https://docs.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide) <br>
 [Centro de administração do Exchange no Exchange Online](https://docs.microsoft.com/pt-br/exchange/exchange-admin-center) <br>
 [Sobre a função de administrador do Exchange Online](https://docs.microsoft.com/pt-br/microsoft-365/admin/add-users/about-exchange-online-admin-role?view=o365-worldwide) <br>
