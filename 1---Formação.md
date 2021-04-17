@@ -23,6 +23,7 @@
 2 - [Curso de microsoft exchange server](https://www.youtube.com/watch?v=PDaJsx9cJBo&list=PLyasZ9VOnqAJVAgCZWQ3f4EOrmy9F7nRm&index=1) - OK<br>
 3.1 - [Administrando o Microsoft Exchange Server](https://uniacademy.com.br/cursos/administrando-o-microsoft-exchange-server/) - OK <br>
 4.1 - [Exchange Online para Administradores](https://uniacademy.com.br/cursos/exchange-online-para-administradores/) - OK <br>
+4.1 - [Exchange Server 2016 Training](https://www.youtube.com/watch?v=6-d_LDCcGKU&list=PLl-TyRfv317gWWCC0rIL24kC6ISZ5PIQ5) <br>
 4.1 - [Office 365 - Exchange Online - Beginner to Professional 2019](https://www.udemy.com/course/o365exchangeonline/) <br>
 4.2 - [Microsoft Club - Modulo 3 - ...]() <br>
 
