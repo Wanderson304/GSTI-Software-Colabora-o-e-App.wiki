@@ -33,6 +33,8 @@
 7 - [Complete Exchange 2013 and 2016 Practical Guide](https://www.udemy.com/course/complete-exchange-2013-practical-guide/) <br>
 8 - [Exchange Server 2016 Administration with Real life scenarios](https://www.udemy.com/course/exchange-server-2016-learn-to-become-expert/) <br>
 
+[**Séries de Exchange Server 2013**](https://www.youtube.com/watch?v=nXb3bA421y8&list=PLXgpkh7qd-qssZRp3hGb1lNgkqDRy-XWg) <br>
+
 **Solução de problemas**
 
 [Problemas atuais com o Microsoft Exchange ActiveSync e dispositivos de terceiros](https://support.microsoft.com/pt-br/help/2563324/current-issues-with-exchange-activesync-and-third-party-device) <br>
