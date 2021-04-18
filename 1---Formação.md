@@ -42,6 +42,7 @@
 [Correções ou soluções para problemas recentes no Outlook para PC](https://support.office.com/pt-pt/article/corre%C3%A7%C3%B5es-ou-solu%C3%A7%C3%B5es-para-problemas-recentes-no-outlook-para-pc-ecf61305-f84f-4e13-bb73-95a214ac1230) <br>
 [Associado a Office 365](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/1.-0-Forma%C3%A7%C3%A3o---Office-365) <br>
 [Varias soluções do dia a dia](https://solucoesms.com.br/tag/exchange/) <br>
+[Como identificar e resolver problemas de envio/recebimento de e-mail no Microsoft Exchange Server](https://social.technet.microsoft.com/wiki/pt-br/contents/articles/22504.como-identificar-e-resolver-problemas-de-enviorecebimento-de-e-mail-no-microsoft-exchange-server.aspx) <br>
 
 **Outros**
 
