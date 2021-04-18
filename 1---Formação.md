@@ -129,7 +129,7 @@
 [Mxtoolbox](https://mxtoolbox.com/EmailHeaders.aspx) - Analises de cabeçalho de mensagem <br>
 [Mxtoolbox](https://mxtoolbox.com/EmailHeaders.aspx) - Lista de Blacklist  <br>
 [Lista de Blacklist](https://i7host.com.br/seu-email-esta-em-blacklist/) <br>
-
+[Teste de envio de e-mail via SMTP [](https://www.wikihow.com/Send-Email-Using-Telnet) <br>
 **Outros**
 
 1 - [Doc PowerShell Exchange On-line](https://docs.microsoft.com/pt-br/powershell/exchange/index.md?view=exchange-ps) <br>
