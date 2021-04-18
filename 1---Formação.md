@@ -138,7 +138,7 @@
 **Conectores**
 
 [Send Connector or Receive Connector configured in Exchange Server 2013](https://www.youtube.com/watch?v=0cX95y8fIcw) <br>
-[Configuring Exchange Server 2016 to send and receive outside emails](https://www.youtube.com/watch?v=yZq5q9bNu9s) <br>
+[Configuring Exchange Server 2016 to send and receive outside emails](https://www.youtube.com/watch?v=yZq5q9bNu9s) - OK <br>
 [Conector Receive Connectors](https://www.youtube.com/watch?v=DaNSKWBbJkA) <br>
 
 
