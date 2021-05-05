@@ -142,6 +142,8 @@
 [Configuring Exchange Server 2016 to send and receive outside emails](https://www.youtube.com/watch?v=yZq5q9bNu9s) - OK <br>
 [Conector Receive Connectors](https://www.youtube.com/watch?v=DaNSKWBbJkA) - OK<br>
 
+**Fluxo de e-mail**
 
+[Gerenciar regras de fluxo de emails no Exchange Online](https://docs.microsoft.com/pt-br/exchange/security-and-compliance/mail-flow-rules/manage-mail-flow-rules) <br>
 
 
