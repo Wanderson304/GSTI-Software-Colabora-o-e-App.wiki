@@ -25,7 +25,7 @@
 4.1 - [Exchange Online para Administradores](https://uniacademy.com.br/cursos/exchange-online-para-administradores/) - OK <br>
 4.1 - [Exchange Server 2016 Training](https://www.youtube.com/watch?v=6-d_LDCcGKU&list=PLl-TyRfv317gWWCC0rIL24kC6ISZ5PIQ5) Aula 03 - OK <br>
 4.1 - [Office 365 - Exchange Online - Beginner to Professional 2019](https://www.udemy.com/course/o365exchangeonline/) <br>
-4.2 - [Microsoft Club - Modulo 3](https://microsoftclub.club.hotmart.com/lesson/gmeLBLx2On/antispam-microsoft-(eop)) - Aula 04 - ...<br>
+4.2 - [Microsoft Club - Modulo 3](https://microsoftclub.club.hotmart.com/lesson/gmeLBLx2On/antispam-microsoft-(eop)) - Aula 05 - ...<br>
 
 
 5 - [70-662: Deploying Microsoft Exchange Server 2010](https://www.udemy.com/course/70-662-deploying-microsoft-exchange-server-2010/) <br>
@@ -117,7 +117,6 @@
 **Gerenciamento database**
 
 [Gerenciando uma mailbox database no Exchange Server](https://uniacademy.com.br/gerenciando-databases-no-exchange-server/) <br>
-
 
 **Desistação**
 
