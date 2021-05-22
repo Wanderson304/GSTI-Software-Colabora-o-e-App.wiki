@@ -27,7 +27,6 @@
 4.1 - [Office 365 - Exchange Online - Beginner to Professional 2019](https://www.udemy.com/course/o365exchangeonline/) <br>
 4.2 - [Microsoft Club](https://microsoftclub.club.hotmart.com/lesson/gmeLBLx2On/antispam-microsoft-(eop)) -  Modulo 4 - ...<br>
 
-
 5 - [70-662: Deploying Microsoft Exchange Server 2010](https://www.udemy.com/course/70-662-deploying-microsoft-exchange-server-2010/) <br>
 6 - [Microsoft 70-341: Core Solutions of Exchange Server 201](https://www.udemy.com/course/microsoft-70-341-core-solutions-of-exchange-server-2013/) <br>
 7 - [Complete Exchange 2013 and 2016 Practical Guide](https://www.udemy.com/course/complete-exchange-2013-practical-guide/) <br>
@@ -102,6 +101,7 @@
 **Gerenciamento grupos / Caixa / Grupos**
 
 [Caixas de correio compartilhadas](https://docs.microsoft.com/pt-br/exchange/collaboration/shared-mailboxes/shared-mailboxes?view=exchserver-2019) <br>
+[Abrir e usar uma caixa de correio no Outlook](https://support.microsoft.com/pt-br/office/abrir-e-usar-uma-caixa-de-correio-no-outlook-d94a8e9e-21f1-4240-808b-de9c9c088afd?WT.mc_id=365AdminCSH_inproduct&ui=pt-BR&rs=pt-BR&ad=BR) <br>
 [Criando caixas de correio em massa via PowerShell no Exchange Server](https://uniacademy.com.br/criando-caixas-de-correio-em-massa/) <br>
 [Exportar .PST usuario](https://docs.microsoft.com/pt-br/exchange/recipients/mailbox-import-and-export/export-procedures?view=exchserver-2019) <br>
 [Como contar a quantidade de Mailbox ( Caixas de correio ) em uma Database no Exchange Server 2013 / 2010](https://uniacademy.com.br/como-contar-a-quantidade-de-mailbox-caixas-de-correio-em-uma-database-no-exchange-server-2013-2010/) <br>
