@@ -101,6 +101,8 @@
 **Gerenciamento grupos / Caixa / Grupos**
 
 [Caixas de correio compartilhadas](https://docs.microsoft.com/pt-br/exchange/collaboration/shared-mailboxes/shared-mailboxes?view=exchserver-2019) <br>
+[O que voce não sabe sobre caixas compartilhadas no Exchange Online (Shared Mailbox)](https://www.youtube.com/watch?v=tfr2m_MFKWI) <br>
+
 [Abrir e usar uma caixa de correio no Outlook](https://support.microsoft.com/pt-br/office/abrir-e-usar-uma-caixa-de-correio-no-outlook-d94a8e9e-21f1-4240-808b-de9c9c088afd?WT.mc_id=365AdminCSH_inproduct&ui=pt-BR&rs=pt-BR&ad=BR) <br>
 [Criando caixas de correio em massa via PowerShell no Exchange Server](https://uniacademy.com.br/criando-caixas-de-correio-em-massa/) <br>
 [Exportar .PST usuario](https://docs.microsoft.com/pt-br/exchange/recipients/mailbox-import-and-export/export-procedures?view=exchserver-2019) <br>
