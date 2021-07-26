@@ -131,12 +131,13 @@
 [Mxtoolbox](https://mxtoolbox.com/EmailHeaders.aspx) - Lista de Blacklist  <br>
 [Lista de Blacklist](https://i7host.com.br/seu-email-esta-em-blacklist/) <br>
 [Teste de envio de e-mail via SMTP [](https://www.wikihow.com/Send-Email-Using-Telnet) <br>
+
 **Outros**
 
 1 - [Doc PowerShell Exchange On-line](https://docs.microsoft.com/pt-br/powershell/exchange/index.md?view=exchange-ps) <br>
 2 - [Powershell – Habilitando conexão remota](https://www.joaoheytor.com/2016/07/08/powershell-habilitando-conexao-remota/) <br>
 3 - [Use o módulo Exchange Online PowerShell V2](https://uniacademy.com.br/use-o-modulo-exchange-online-powershell-v2/) <br>
-
+4 - [Adicionar / remover permissões de calendário no Office 365 / Exchange via PowerShell](https://dicasdeinfra.com.br/adicionar-remover-permissoes-de-calendario-no-office-365-exchange-via-powershell/?utm_source=instagram&utm_medium=post&utm_campaign=) <br>
 **Conectores**
 
 [Send Connector or Receive Connector configured in Exchange Server 2013](https://www.youtube.com/watch?v=0cX95y8fIcw) - OK <br>
