@@ -115,6 +115,7 @@
 [Office 365 – Obtendo o tamanho das caixas de correio via PowerShell](https://paulosantanna.com/2019/05/31/office-365-obtendo-o-tamanho-das-caixas-de-correio-via-powershell/) <br>
 [Exchange Server – Listar / Exportar informações da Caixa de Correio do Servidor](https://andrelaudari.wordpress.com/2014/05/13/exchange-server-listar-exportar-informacoes-da-caixa-de-correio-do-servidor/) <br>
 [Comando de gerenciamentos](https://sid-500.com/category/microsoft-365/) <br>
+[Bloqueando envios e recebimentos de e-mails externos com Office 365](https://www.redbelt.com.br/blog/2020/11/12/bloqueando-envios-e-recebimentos-de-e-mails-externos-com-office-365/) <br>
 
 **Gerenciamento database**
 
