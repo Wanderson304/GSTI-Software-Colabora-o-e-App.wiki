@@ -106,6 +106,7 @@
 [Abrir e usar uma caixa de correio no Outlook](https://support.microsoft.com/pt-br/office/abrir-e-usar-uma-caixa-de-correio-no-outlook-d94a8e9e-21f1-4240-808b-de9c9c088afd?WT.mc_id=365AdminCSH_inproduct&ui=pt-BR&rs=pt-BR&ad=BR) <br>
 [Criando caixas de correio em massa via PowerShell no Exchange Server](https://uniacademy.com.br/criando-caixas-de-correio-em-massa/) <br>
 [Exportar .PST usuario](https://docs.microsoft.com/pt-br/exchange/recipients/mailbox-import-and-export/export-procedures?view=exchserver-2019) <br>
+[Exportando uma Mailbox para .PST](https://www.youtube.com/watch?v=BqDisYHWcS0) <br>
 [Como contar a quantidade de Mailbox ( Caixas de correio ) em uma Database no Exchange Server 2013 / 2010](https://uniacademy.com.br/como-contar-a-quantidade-de-mailbox-caixas-de-correio-em-uma-database-no-exchange-server-2013-2010/) <br>
 [Mover usuário para outra base de mailbox](https://blogs.itpro.es/jairgomez/2015/06/12/exchange-server-2013-mover-buzon-de-usuario-a-otra-base-de-datos-de-buzones/) <br>
 [Usar o Backup do Windows Server para fazer backup e restaurar dados do Exchange](https://docs.microsoft.com/pt-br/exchange/using-windows-server-backup-to-back-up-and-restore-exchange-data-exchange-2013-help) <br>
