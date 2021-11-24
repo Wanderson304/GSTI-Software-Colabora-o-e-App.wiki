@@ -105,6 +105,7 @@
 
 [Abrir e usar uma caixa de correio no Outlook](https://support.microsoft.com/pt-br/office/abrir-e-usar-uma-caixa-de-correio-no-outlook-d94a8e9e-21f1-4240-808b-de9c9c088afd?WT.mc_id=365AdminCSH_inproduct&ui=pt-BR&rs=pt-BR&ad=BR) <br>
 [Criando caixas de correio em massa via PowerShell no Exchange Server](https://uniacademy.com.br/criando-caixas-de-correio-em-massa/) <br>
+[Export emails for .PST - Leires](https://www.youtube.com/watch?v=0LKcsGYwbds) <br>
 [Exportar .PST usuario](https://docs.microsoft.com/pt-br/exchange/recipients/mailbox-import-and-export/export-procedures?view=exchserver-2019) <br>
 [Exportando uma Mailbox para .PST](https://www.youtube.com/watch?v=BqDisYHWcS0) <br>
 [Email Help - PST Files: Exporting / Importing](https://www.youtube.com/watch?v=49cHpL4rsVw) <br>
