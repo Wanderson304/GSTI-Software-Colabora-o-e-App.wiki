@@ -1,6 +1,7 @@
 **Formação**´
 
 [Documentação](https://docs.microsoft.com/pt-br/exchange/exchange-server-2013-exchange-2013-help) - [Parei aqui](https://docs.microsoft.com/pt-br/exchange/planning-and-deployment-for-exchange-2013-installation-instructions) <br>
+[Gerenciador de Assinaturas Outlook](https://www.codetwo.com/email-signatures/?utm_source=capterra) <br>
 
 [Instalando Exchange Server 2013](https://jeffersoncastilho.com.br/2014/05/06/instalando-o-exchange-2013/) <br>
 [Instalando o Microsoft Exchange Server 2013](https://uniacademy.com.br/instalando-o-exchange-server-2013/) <br>
