@@ -155,5 +155,6 @@
 **Fluxo de e-mail**
 
 [Gerenciar regras de fluxo de emails no Exchange Online](https://docs.microsoft.com/pt-br/exchange/security-and-compliance/mail-flow-rules/manage-mail-flow-rules) <br>
+[How to Add External Email Warning Message – Prevent Email Spoofing in Office 365](https://o365reports.com/2020/03/25/how-to-add-external-email-warning-message/#Configure_External_warning_message_GUI) <br>
 
 
