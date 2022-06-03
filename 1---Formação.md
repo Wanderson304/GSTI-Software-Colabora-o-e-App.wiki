@@ -158,5 +158,7 @@
 
 [Gerenciar regras de fluxo de emails no Exchange Online](https://docs.microsoft.com/pt-br/exchange/security-and-compliance/mail-flow-rules/manage-mail-flow-rules) <br>
 [How to Add External Email Warning Message – Prevent Email Spoofing in Office 365](https://o365reports.com/2020/03/25/how-to-add-external-email-warning-message/#Configure_External_warning_message_GUI) <br>
+[Criar listas de remetentes seguros](https://docs.microsoft.com/pt-br/microsoft-365/security/office-365-security/create-safe-sender-lists-in-office-365?view=o365-worldwide) <br>
+[Criar listas de remetentes bloqueados](https://docs.microsoft.com/pt-br/microsoft-365/security/office-365-security/create-block-sender-lists-in-office-365?view=o365-worldwide) <br>
 
 
