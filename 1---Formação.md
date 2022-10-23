@@ -13,10 +13,6 @@
 [Sobre a função de administrador do Exchange Online](https://docs.microsoft.com/pt-br/microsoft-365/admin/add-users/about-exchange-online-admin-role?view=o365-worldwide) <br>
 
 [Inplantação](https://docs.microsoft.com/pt-br/exchange/planning-and-deployment-for-exchange-2013-installation-instructions) <br>
-[Migrando correio corporativo da Kinghost para o Exchange Online via Quest OnDemand Migration](https://www.youtube.com/watch?v=l1vcihl7VVw&t=31s) <br>
-[Migrando e mails para o Exchange Online - Azure Week Ed. 2](https://www.youtube.com/watch?v=p-OU9Ho0_AA) <br>
-[How to Migrate from Gsuite (GMAIL) to Office365 - Step by Step demo](https://www.youtube.com/watch?v=1FTGIcNWRQ4) <br>
-[Migração de Google Apps para Office365 (Na Prática)](https://www.youtube.com/watch?v=34TzUv33hyo&t=2s) - **Antigo**<br> 
 
 [Formação SharePoint](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/2.0-Forma%C3%A7%C3%A3o-SharePoint) <br>
 
