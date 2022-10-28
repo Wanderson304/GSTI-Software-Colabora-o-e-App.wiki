@@ -41,6 +41,7 @@
 [Associado a Office 365](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/1.-0-Forma%C3%A7%C3%A3o---Office-365) <br>
 [Varias soluções do dia a dia](https://solucoesms.com.br/tag/exchange/) <br>
 [Como identificar e resolver problemas de envio/recebimento de e-mail no Microsoft Exchange Server](https://social.technet.microsoft.com/wiki/pt-br/contents/articles/22504.como-identificar-e-resolver-problemas-de-enviorecebimento-de-e-mail-no-microsoft-exchange-server.aspx) <br>
+[Outlook pedindo senha e o FIM da Autenticação Básica](https://www.youtube.com/watch?v=HVZuN4g5tb4) - [[ TOP ]]<br>
 
 **Outros**
 
