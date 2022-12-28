@@ -134,9 +134,9 @@
 
 **Ferramentas e Recursos de ADM** <br>
 
-[Testconnectivity](https://testconnectivity.microsoft.com/tests/o365) - Analises de cabeçalho de mensagem<br>
+[Testconnectivity](https://testconnectivity.microsoft.com/tests/o365) - Teste de conectividade e fluxo de entrega<br>
 [Mxtoolbox](https://mxtoolbox.com/EmailHeaders.aspx) - Analises de cabeçalho de mensagem <br>
-[Mxtoolbox](https://mxtoolbox.com/EmailHeaders.aspx) - Lista de Blacklist  <br>
+[Mxtoolbox](https://www.site24x7.com/tools/blacklist-check.html) - Blacklist<br>
 [Lista de Blacklist](https://i7host.com.br/seu-email-esta-em-blacklist/) <br>
 [Teste de envio de e-mail via SMTP [](https://www.wikihow.com/Send-Email-Using-Telnet) <br>
 
