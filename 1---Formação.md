@@ -118,7 +118,8 @@
 [Mover usuário para outra base de mailbox](https://blogs.itpro.es/jairgomez/2015/06/12/exchange-server-2013-mover-buzon-de-usuario-a-otra-base-de-datos-de-buzones/) <br>
 [Usar o Backup do Windows Server para fazer backup e restaurar dados do Exchange](https://docs.microsoft.com/pt-br/exchange/using-windows-server-backup-to-back-up-and-restore-exchange-data-exchange-2013-help) <br>
 [Backup e Restore em um Microsoft Exchange Server 2013 com o Microsoft Windows Backup](https://www.youtube.com/watch?v=aK5LashwLm0) <br>
-[Importar Mailbox](Importing PST to Office 365 Exchange online mailboxes through the new Import Service) <br>
+[Office365 Exchange Online PST Import Service - It's EASY.](https://www.youtube.com/watch?v=_QqrhZOFryY) <br>
+[Export Exchange mailbox to PST File / Exportar email do Exchange para arquivo PST](https://www.youtube.com/watch?v=q9vEb4NWVGY) <br>
 
 [Office 365 – Obtendo o tamanho das caixas de correio via PowerShell](https://paulosantanna.com/2019/05/31/office-365-obtendo-o-tamanho-das-caixas-de-correio-via-powershell/) <br>
 [Exchange Server – Listar / Exportar informações da Caixa de Correio do Servidor](https://andrelaudari.wordpress.com/2014/05/13/exchange-server-listar-exportar-informacoes-da-caixa-de-correio-do-servidor/) <br>
