@@ -4,8 +4,8 @@
 
 **telnet** [ip ou nome do smtp] 25  <br>
 **helo** ln01 <br>
-**mail from:** suportebwise@br.com.br  <br>
-**rcpt to:** otavioj@gmail.com  <br>
+**mail from:** xxx@br.com.br  <br>
+**rcpt to:** xxx@gmail.com  <br>
 **data** <br>
 **subject:** Teste de envio de email Teste de envio de email <br>
 
