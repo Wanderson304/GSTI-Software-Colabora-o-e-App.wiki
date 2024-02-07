@@ -55,6 +55,7 @@
 [Criar e gerenciar grupos de distribuição no Exchange Online](https://docs.microsoft.com/pt-br/exchange/recipients-in-exchange-online/manage-distribution-groups/manage-distribution-groups) <br>
 [Gerenciar grupos de distribuição](https://docs.microsoft.com/pt-br/exchange/recipients/distribution-groups?view=exchserver-2019) <br>
 [permite encaminhamento para domínio externo](https://jasoncoltrin.com/2021/12/20/how-to-fix-550-5-7-520-access-denied-your-organization-does-not-allow-external-forwarding/) - [[IMPORTANTE]]<br> 
+[Habilitar caixas de correio de arquivo](https://learn.microsoft.com/pt-br/purview/enable-archive-mailboxes?view=o365-worldwide) <br>
 
 **Sites e Blogs**
 
