@@ -45,7 +45,11 @@
 
 [**Guia de estudos do Exchange Server 2019 - Parte I**](https://uniacademy.com.br/guia-de-estudos-do-exchange-server-2019-2/?fbclid=IwAR2H7ZTTepseiiNYRvxefizChrjko8lWoza_oJ3mhJifIJA5Mat84XXbwEs) <br>
 [**Guia de estudos do Exchange Server 2019 - parte II**](https://www.alitajran.com/exchange-server/) <br>
-[**Exchange Server high availability**](https://www.alitajran.com/exchange-server-high-availability/) <br>
+
+[**Exchange Server: Install, configure, and manage.**](https://www.alitajran.com/exchange-server/) - [[TOP]] <br>
+[**Exchange Server: high availability**](https://www.alitajran.com/exchange-server-high-availability/) - [[TOP] <br>
+[**Exchange Server:**](https://www.alitajran.com/exchange-hybrid/) <br>
+
 [13 Comandos obrigatórios do Microsoft 365 Powershell](https://dicasdeinfra.com.br/13-comandos-obrigatorios-do-microsoft-365-powershell/) <br>
 [Exchange Server – Scripts e ferramentas para monitoração e administração do ambiente](https://blogdolopez.com/2015/09/03/exchange-server-scripts-e-ferramentas-para-monitoracao-e-administracao-do-ambiente%E2%80%8F/) <br>
 [7 Scripts de PowerShell para Microsoft 365 que você precisa conhecer](https://uniacademy.com.br/7-scripts-de-powershell-para-microsoft-365-que-voce-precisa-conhecer-2/) <br>
