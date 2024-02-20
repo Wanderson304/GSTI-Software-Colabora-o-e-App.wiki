@@ -106,6 +106,7 @@
 
 **Gerenciamento grupos / Caixa / Grupos**
 
+[Conheça os 5 tipos de grupos do Microsoft 365 e suas diferenças](https://www.youtube.com/watch?v=vxIXZW0dyt0&list=PLHam2S7509zIgcHlX1rNHQf2mkQJey9fw&index=43) <br>
 [Caixas de correio compartilhadas](https://docs.microsoft.com/pt-br/exchange/collaboration/shared-mailboxes/shared-mailboxes?view=exchserver-2019) <br>
 [O que voce não sabe sobre caixas compartilhadas no Exchange Online (Shared Mailbox)](https://www.youtube.com/watch?v=tfr2m_MFKWI) <br>
 
