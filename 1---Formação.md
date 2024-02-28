@@ -129,6 +129,7 @@
 [Exchange Server – Listar / Exportar informações da Caixa de Correio do Servidor](https://andrelaudari.wordpress.com/2014/05/13/exchange-server-listar-exportar-informacoes-da-caixa-de-correio-do-servidor/) <br>
 [Comando de gerenciamentos](https://sid-500.com/category/microsoft-365/) <br>
 [Bloqueando envios e recebimentos de e-mails externos com Office 365](https://www.redbelt.com.br/blog/2020/11/12/bloqueando-envios-e-recebimentos-de-e-mails-externos-com-office-365/) <br>
+[How to prevent Office 365 users from sending emails outside the organization?](https://www.codetwo.com/admins-blog/how-to-prevent-office-365-users-from-sending-emails-outside-organization/) - [[TOP]]
 
 **Gerenciamento database**
 
