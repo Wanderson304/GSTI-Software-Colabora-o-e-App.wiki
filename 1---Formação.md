@@ -130,6 +130,7 @@
 [Comando de gerenciamentos](https://sid-500.com/category/microsoft-365/) <br>
 [Bloqueando envios e recebimentos de e-mails externos com Office 365](https://www.redbelt.com.br/blog/2020/11/12/bloqueando-envios-e-recebimentos-de-e-mails-externos-com-office-365/) <br>
 [How to prevent Office 365 users from sending emails outside the organization?](https://www.codetwo.com/admins-blog/how-to-prevent-office-365-users-from-sending-emails-outside-organization/) - [[TOP]]
+[Como importar PST no Outlook - Microsoft 365](https://www.youtube.com/watch?v=PH21dCfB9uc&list=PLHam2S7509zIgcHlX1rNHQf2mkQJey9fw&index=27) <br>
 
 **Gerenciamento database**
 
