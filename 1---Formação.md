@@ -21,9 +21,8 @@
 4.1 - [Exchange Online para Administradores](https://uniacademy.com.br/cursos/exchange-online-para-administradores/) - OK <br>
 4.1 - [Exchange Server 2016 Training](https://www.youtube.com/watch?v=6-d_LDCcGKU&list=PLl-TyRfv317gWWCC0rIL24kC6ISZ5PIQ5) Aula 03 - OK <br>
 
-5 - [70-662: Deploying Microsoft Exchange Server 2010](https://www.udemy.com/course/70-662-deploying-microsoft-exchange-server-2010/) - ... <br>
-6 - [Microsoft 70-341: Core Solutions of Exchange Server 201](https://www.udemy.com/course/microsoft-70-341-core-solutions-of-exchange-server-2013/) <br>
-7 - [Complete Exchange 2013 and 2016 Practical Guide](https://www.udemy.com/course/complete-exchange-2013-practical-guide/) <br>
+7.1 - [Complete Exchange 2013 and 2016 Practical Guide](https://www.udemy.com/course/complete-exchange-2013-practical-guide/) - ... <br>
+7.2 - [Learn Microsoft Exchange Server and Hybrid, Office 365 & DAG](https://www.udemy.com/course/learn-microsoft-exchange-server-beginner-to-master/?couponCode=KEEPLEARNING) <br>
 8 - [Exchange Server 2016 Administration with Real life scenarios](https://www.udemy.com/course/exchange-server-2016-learn-to-become-expert/) <br>
 
 [**Séries de Exchange Server 2013**](https://www.youtube.com/watch?v=nXb3bA421y8&list=PLXgpkh7qd-qssZRp3hGb1lNgkqDRy-XWg) <br>
