@@ -20,9 +20,8 @@
 3.1 - [Administrando o Microsoft Exchange Server](https://uniacademy.com.br/cursos/administrando-o-microsoft-exchange-server/) - OK <br>
 4.1 - [Exchange Online para Administradores](https://uniacademy.com.br/cursos/exchange-online-para-administradores/) - OK <br>
 4.1 - [Exchange Server 2016 Training](https://www.youtube.com/watch?v=6-d_LDCcGKU&list=PLl-TyRfv317gWWCC0rIL24kC6ISZ5PIQ5) Aula 03 - OK <br>
-4.2 - [Microsoft Club](https://microsoftclub.club.hotmart.com/lesson/gmeLBLx2On/antispam-microsoft-(eop)) -  Modulo 3 - Office 365 ATP -  ...<br>
 
-5 - [70-662: Deploying Microsoft Exchange Server 2010](https://www.udemy.com/course/70-662-deploying-microsoft-exchange-server-2010/) <br>
+5 - [70-662: Deploying Microsoft Exchange Server 2010](https://www.udemy.com/course/70-662-deploying-microsoft-exchange-server-2010/) - ... <br>
 6 - [Microsoft 70-341: Core Solutions of Exchange Server 201](https://www.udemy.com/course/microsoft-70-341-core-solutions-of-exchange-server-2013/) <br>
 7 - [Complete Exchange 2013 and 2016 Practical Guide](https://www.udemy.com/course/complete-exchange-2013-practical-guide/) <br>
 8 - [Exchange Server 2016 Administration with Real life scenarios](https://www.udemy.com/course/exchange-server-2016-learn-to-become-expert/) <br>
