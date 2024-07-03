@@ -169,6 +169,6 @@
 *8ERROS CRONOLOGICOS**
 
 [Topology Provider coundn’t find the Microsoft Exchange Active Directory Topology service](https://exchange3123.rssing.com/chan-50558979/article4-live.html) <br>
-[???]() <br>
+[HTTP 400 Bad Request](https://learn.microsoft.com/pt-br/previous-versions/troubleshoot/exchange/exchangeserver/400-bad-request) <br>
 
 
