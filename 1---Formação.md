@@ -166,4 +166,9 @@
 [Criar listas de remetentes seguros](https://docs.microsoft.com/pt-br/microsoft-365/security/office-365-security/create-safe-sender-lists-in-office-365?view=o365-worldwide) <br>
 [Criar listas de remetentes bloqueados](https://docs.microsoft.com/pt-br/microsoft-365/security/office-365-security/create-block-sender-lists-in-office-365?view=o365-worldwide) <br>
 
+*8ERROS CRONOLOGICOS**
+
+[Topology Provider coundn’t find the Microsoft Exchange Active Directory Topology service](https://exchange3123.rssing.com/chan-50558979/article4-live.html) <br>
+[???]() <br>
+
 
