@@ -38,6 +38,7 @@
 [Como identificar e resolver problemas de envio/recebimento de e-mail no Microsoft Exchange Server](https://social.technet.microsoft.com/wiki/pt-br/contents/articles/22504.como-identificar-e-resolver-problemas-de-enviorecebimento-de-e-mail-no-microsoft-exchange-server.aspx) <br>
 [Outlook pedindo senha e o FIM da Autenticação Básica](https://www.youtube.com/watch?v=HVZuN4g5tb4) - [[ TOP ]]<br>
 [Como configurar a autenticação moderna no Office 365 (outlook pedindo senha)](https://www.youtube.com/watch?v=5PY97HoR32U) - [[ TOP ]] <br>
+[Topology Provider coundn’t find the Microsoft Exchange Active Directory Topology service on end point ‘TopologyClientTcpEndpoint (localhost)’](https://www.faqforge.com/microsoft-exchange-server-2016/topology-provider-coundnt-find-microsoft-exchange-active-directory-topology-service-end-point-topologyclienttcpendpoint-localhost/) - [[OK]]<br>
 
 **Outros**
 
