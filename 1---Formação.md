@@ -8,8 +8,6 @@
 [Instalando o Microsoft Exchange Server 2013](https://uniacademy.com.br/instalando-o-exchange-server-2013/) <br>
 [How to Install Exchange Server 2013](https://practical365.com/how-to-install-exchange-server-2013/) <br>
 [Instalando Microsoft Exchange Server 2013 passo a passo](https://www.youtube.com/watch?v=wJeS2rrqz78) - OK <br>
-[Implantando e Administrando o Microsoft Exchange Server 2019](https://www.udemy.com/course/administrando-o-microsoft-exchange-server-2019/) <br>
-
 
 [Formação SharePoint](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/2.0-Forma%C3%A7%C3%A3o-SharePoint) <br>
 
@@ -21,6 +19,7 @@
 4.1 - [Exchange Online para Administradores](https://uniacademy.com.br/cursos/exchange-online-para-administradores/) - OK <br>
 4.1 - [Tudo sobre Exchange Server 2019](https://www.youtube.com/watch?v=pRJUZ4yK4ww&list=PLOGTZxxmWGy4U8ulXvBhZaQJPtVhL3GWO) - ... <br>
 4.1 - [Exchange Server 2016 Training](https://www.youtube.com/watch?v=6-d_LDCcGKU&list=PLl-TyRfv317gWWCC0rIL24kC6ISZ5PIQ5) Aula 03 - OK <br>
+4.1 - [Implantando e Administrando o Microsoft Exchange Server 2019](https://www.udemy.com/course/administrando-o-microsoft-exchange-server-2019/) <br>
 
 7.1 - [Complete Exchange 2013 and 2016 Practical Guide](https://www.udemy.com/course/complete-exchange-2013-practical-guide/) - ... <br>
 7.2 - [Learn Microsoft Exchange Server and Hybrid, Office 365 & DAG](https://www.udemy.com/course/learn-microsoft-exchange-server-beginner-to-master/?couponCode=KEEPLEARNING) <br>
