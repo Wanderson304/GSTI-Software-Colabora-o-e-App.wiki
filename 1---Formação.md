@@ -133,7 +133,10 @@
 
 **Gerenciamento database**
 
+[Doc Manage mailbox databases in Exchange Server](https://learn.microsoft.com/en-us/exchange/architecture/mailbox-servers/manage-databases?view=exchserver-2019) <br>
+
 [Gerenciando uma mailbox database no Exchange Server](https://uniacademy.com.br/gerenciando-databases-no-exchange-server/) <br>
+[Criar e Mover Database no Exchange Server 2019](https://www.youtube.com/watch?v=gW8ReNehWkw&list=PLOGTZxxmWGy4U8ulXvBhZaQJPtVhL3GWO&index=6) <br>
 
 **Desistação**
 
