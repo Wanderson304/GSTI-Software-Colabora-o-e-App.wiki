@@ -3,7 +3,7 @@
 [Doc geral](https://support.monday.com/hc/pt-br) <br>
 [Doc Administrador](https://support.monday.com/hc/pt/articles/115005321509-Tudo-sobre-o-Administrador) <br>
 
-[primeiros Passos com a Moday](https://www.youtube.com/watch?v=9769tWVToGI&list=PLZ0hMuh9wFe49sGbzckevRlONhb0UJWLG) <br>
+[Primeiros Passos com a Moday](https://www.youtube.com/watch?v=9769tWVToGI&list=PLZ0hMuh9wFe49sGbzckevRlONhb0UJWLG) <br>
 [Demonstração básica | monday.com (Portuguese)](https://www.youtube.com/watch?v=pCZRSDPEa3I) <br/>
 [como usar monday.com | conceitos básicos em português](https://www.youtube.com/watch?v=S_1ZYqWT6so&list=PLZ0hMuh9wFe49sGbzckevRlONhb0UJWLG) <br/>
 [Sistema Monday Dicas & Orientações](https://www.youtube.com/watch?v=gBY0fD1wsBA) <br/>
