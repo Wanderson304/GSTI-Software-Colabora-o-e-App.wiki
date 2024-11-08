@@ -1,6 +1,7 @@
 **Monday**
 
-Ferramenta de gestão de fluxo de trabalho [Saiba Mais](https://monday.com/lp/lang/pt/yt/multiselect/?utm_source=adwordsyoutube&utm_campaign=br-pt-lang_v_25-65_all_trgt2_desk&aw_keyword=&aw_match_type=&gclid=CjwKCAiAg6yRBhBNEiwAeVyL0KumPhsi529aNlitqUlvozNj2rl-eoY6bS4eRfkT39KFLqq2RuhwLRoCvEYQAvD_BwE) <br>
+[Doc geral](https://support.monday.com/hc/pt-br) <br>
+[Doc Administrador](https://support.monday.com/hc/pt/articles/115005321509-Tudo-sobre-o-Administrador) <br>
 
 [Demonstração básica | monday.com (Portuguese)](https://www.youtube.com/watch?v=pCZRSDPEa3I) <br/>
 [como usar monday.com | conceitos básicos em português](https://www.youtube.com/watch?v=S_1ZYqWT6so&list=PLZ0hMuh9wFe49sGbzckevRlONhb0UJWLG) <br/>
@@ -9,3 +10,4 @@ Ferramenta de gestão de fluxo de trabalho [Saiba Mais](https://monday.com/lp/la
 
 **Outros**
 
+[Como se tornar um administrador de conta](https://support.monday.com/hc/pt/articles/360016857680-Como-se-tornar-um-administrador-de-conta) <br>
