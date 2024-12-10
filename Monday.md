@@ -4,6 +4,8 @@
 [Doc Administrador](https://support.monday.com/hc/pt/articles/115005321509-Tudo-sobre-o-Administrador) <br>
 
 [Primeiros Passos com a Moday](https://www.youtube.com/watch?v=9769tWVToGI&list=PLZ0hMuh9wFe49sGbzckevRlONhb0UJWLG) <br>
+[como usar monday.com | introdução às colunas](https://www.youtube.com/watch?v=B7ZenR9WXWY&list=PLZ0hMuh9wFe5tablIQ-0a-coYROdfGQl6) <br>
+
 [Demonstração básica | monday.com (Portuguese)](https://www.youtube.com/watch?v=pCZRSDPEa3I) <br/>
 [como usar monday.com | conceitos básicos em português](https://www.youtube.com/watch?v=S_1ZYqWT6so&list=PLZ0hMuh9wFe49sGbzckevRlONhb0UJWLG) <br/>
 [Sistema Monday Dicas & Orientações](https://www.youtube.com/watch?v=gBY0fD1wsBA) <br/>
