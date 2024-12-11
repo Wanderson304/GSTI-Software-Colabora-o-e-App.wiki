@@ -20,3 +20,4 @@
 **Outros**
 
 [Como se tornar um administrador de conta](https://support.monday.com/hc/pt/articles/360016857680-Como-se-tornar-um-administrador-de-conta) <br>
+[Coluna de fórmula](https://support.monday.com/hc/pt/articles/360001235445-Coluna-de-f%C3%B3rmula#) <br>
