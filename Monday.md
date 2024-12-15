@@ -10,6 +10,7 @@
 [como usar monday.com | conceitos básicos em português](https://www.youtube.com/watch?v=S_1ZYqWT6so&list=PLZ0hMuh9wFe49sGbzckevRlONhb0UJWLG) <br/>
 [Sistema Monday Dicas & Orientações](https://www.youtube.com/watch?v=gBY0fD1wsBA) <br/>
 [Manage Everything with Monday in 2020](https://www.udemy.com/course/manage-everything-with-monday-in-2020/) <br>
+[Monday (2024): Do Zero ao Avançado!](https://www.udemy.com/course/monday-curso-completo/?couponCode=KEEPLEARNINGBR) <br>
 
 **Automação**
 
