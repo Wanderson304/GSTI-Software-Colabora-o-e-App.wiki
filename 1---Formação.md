@@ -23,7 +23,6 @@
 
 7.1 - [Complete Exchange 2013 and 2016 Practical Guide](https://www.udemy.com/course/complete-exchange-2013-practical-guide/) - ... <br>
 7.2 - [Learn Microsoft Exchange Server and Hybrid, Office 365 & DAG](https://www.udemy.com/course/learn-microsoft-exchange-server-beginner-to-master/?couponCode=KEEPLEARNING) <br>
-8.1 - [Exchange Server 2016 Administration with Real life scenarios](https://www.udemy.com/course/exchange-server-2016-learn-to-become-expert/) <br>
 8.2 - [Microsoft Exchange Server with Powershell](https://www.udemy.com/course/mastering-exchange-server-2016-with-powershell-botootcamp-5h/?couponCode=KEEPLEARNING) <br>
 
 [**Séries de Exchange Server 2013**](https://www.youtube.com/watch?v=nXb3bA421y8&list=PLXgpkh7qd-qssZRp3hGb1lNgkqDRy-XWg) <br>
