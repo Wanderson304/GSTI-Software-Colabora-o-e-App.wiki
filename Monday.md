@@ -11,6 +11,7 @@
 [Sistema Monday Dicas & Orientações](https://www.youtube.com/watch?v=gBY0fD1wsBA) <br/>
 [Manage Everything with Monday in 2020](https://www.udemy.com/course/manage-everything-with-monday-in-2020/) <br>
 [Monday (2024): Do Zero ao Avançado!](https://www.udemy.com/course/monday-curso-completo/?couponCode=KEEPLEARNINGBR) <br>
+[Monday: Do Zero ao Avançado!](https://www.udemy.com/course/monday-curso-completo/?utm_source=adwords&utm_medium=udemyads&utm_campaign=MX_FF-CONV_BR_Search-NB_DSA_Alpha_la.PT_Google&campaigntype=Search&portfolio=Brazil&language=PT&product=Course&test=&audience=DSA&topic=Project_Management&priority=Alpha&funnel=Conversion&utm_content=&utm_term=_._ag_160282768050_._ad_706585633142_._kw__._de_c_._dm__._pl__._ti_dsa-2324911109220_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=CjwKCAjwzMi_BhACEiwAX4YZUIF-y2ocP_rvn0oryKdeRWdmHyoeDcX2zsbWg8o5oalzvGsI5hGp3BoCFG0QAvD_BwE&couponCode=2021PM25) <br>
 
 **Automação**
 
