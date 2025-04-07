@@ -19,7 +19,7 @@
 4.1 - [Exchange Online para Administradores](https://uniacademy.com.br/cursos/exchange-online-para-administradores/) - OK <br>
 4.1 - [Tudo sobre Exchange Server 2019](https://www.youtube.com/watch?v=pRJUZ4yK4ww&list=PLOGTZxxmWGy4U8ulXvBhZaQJPtVhL3GWO) - Aula 11 - ... <br>
 4.1 - [Exchange Server 2016 Training](https://www.youtube.com/watch?v=6-d_LDCcGKU&list=PLl-TyRfv317gWWCC0rIL24kC6ISZ5PIQ5) - Aula 03 - OK <br>
-4.1 - [Implantando e Administrando o Microsoft Exchange Server 2019](https://www.udemy.com/course/administrando-o-microsoft-exchange-server-2019/) <br>
+4.1 - [Implantando e Administrando o Microsoft Exchange Server 2019](https://www.udemy.com/course/administrando-o-microsoft-exchange-server-2019/) - Aki Treinamento - [[Já está pago na Hotmart]] <br>
 8.2 - [Microsoft Exchange Server with Powershell](https://www.udemy.com/course/mastering-exchange-server-2016-with-powershell-botootcamp-5h/?couponCode=KEEPLEARNING) <br>
 
 [**Séries de Exchange Server 2013**](https://www.youtube.com/watch?v=nXb3bA421y8&list=PLXgpkh7qd-qssZRp3hGb1lNgkqDRy-XWg) <br>
