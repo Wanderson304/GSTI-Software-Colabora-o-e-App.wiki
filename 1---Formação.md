@@ -175,3 +175,8 @@
 [HTTP Error 500 ](https://learn.microsoft.com/en-us/answers/questions/755017/http-error-500-after-logging-into-eac-(exchange-20) <br>
 
 
+**Migração**
+
+Associado [Office 365 Migracao](https://github.com/Wanderson304/GSTI-Support-Office-365-Migracao/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
+
+[Como migrar grupos de distribuição para o Microsoft 365](https://www.youtube.com/watch?v=pHMva0hoeZI) <br>
