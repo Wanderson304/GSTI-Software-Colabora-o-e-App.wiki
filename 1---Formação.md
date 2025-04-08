@@ -176,6 +176,6 @@
 
 **Migração**
 
-Associado [Office 365 Migracao](https://github.com/Wanderson304/GSTI-Support-Office-365-Migracao/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
+Associado [Office 365 Migracao](https://github.com/Wanderson304/GSTI-Support-Office-365-Migracao/wiki/Exchange-server-local-para-Office-365) <br>
 
 [Como migrar grupos de distribuição para o Microsoft 365](https://www.youtube.com/watch?v=pHMva0hoeZI) <br>
