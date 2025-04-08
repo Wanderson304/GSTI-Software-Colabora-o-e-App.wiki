@@ -172,8 +172,7 @@
 
 [Topology Provider coundn’t find the Microsoft Exchange Active Directory Topology service](https://exchange3123.rssing.com/chan-50558979/article4-live.html) <br>
 [HTTP 400 Bad Request](https://learn.microsoft.com/pt-br/previous-versions/troubleshoot/exchange/exchangeserver/400-bad-request) <br>
-[HTTP Error 500 ](https://learn.microsoft.com/en-us/answers/questions/755017/http-error-500-after-logging-into-eac-(exchange-20) <br>
-
+[HTTP Error 500](https://learn.microsoft.com/en-us/answers/questions/755017/http-error-500-after-logging-into-eac-(exchange-20)) <br>
 
 **Migração**
 
