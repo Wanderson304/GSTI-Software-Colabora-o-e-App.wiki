@@ -23,6 +23,8 @@
 8.2 - [Microsoft Exchange Server with Powershell](https://www.udemy.com/course/mastering-exchange-server-2016-with-powershell-botootcamp-5h/?couponCode=KEEPLEARNING) <br>
 8.3 - [Leandro Bechara - Dia a dia de TI](https://www.youtube.com/@lsabechara) - Curso de Exchange Server e Migração - TOP <br>
 
+Verificar com o [Leandro bechara](https://www.linkedin.com/in/leandro-bechara/) se ele faz um mentora sobre Migração de Exchange <br>
+
 [**Séries de Exchange Server 2013**](https://www.youtube.com/watch?v=nXb3bA421y8&list=PLXgpkh7qd-qssZRp3hGb1lNgkqDRy-XWg) <br>
 
 **Solução de problemas**
