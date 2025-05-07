@@ -1,5 +1,7 @@
 **Formação**´
 
+**Exchange Server**
+
 [Documentação](https://docs.microsoft.com/pt-br/exchange/exchange-server-2013-exchange-2013-help) - [Parei aqui](https://docs.microsoft.com/pt-br/exchange/planning-and-deployment-for-exchange-2013-installation-instructions) <br>
 [Gerenciador de Assinaturas Outlook](https://www.codetwo.com/email-signatures/?utm_source=capterra) <br>
 [Inplantação](https://docs.microsoft.com/pt-br/exchange/planning-and-deployment-for-exchange-2013-installation-instructions) <br>
